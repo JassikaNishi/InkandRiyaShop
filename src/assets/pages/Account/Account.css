@@ -1,0 +1,77 @@
+
+.account-page {
+  padding: 55px 7% 90px;
+  min-height: 70vh;
+  color: #39382f;
+}
+
+.account-eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #898577;
+  margin-bottom: 12px;
+}
+
+.account-page h1 {
+  font-size: 34px;
+  font-weight: 500;
+  margin-bottom: 35px;
+}
+
+.account-welcome {
+  background: #f8f7f3;
+  padding: 30px;
+  margin-bottom: 35px;
+}
+
+.account-welcome h2 {
+  font-size: 21px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.account-welcome p,
+.account-card p {
+  color: #777267;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.account-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.account-card {
+  padding: 25px;
+  border: 1px solid #e5e2da;
+  color: #39382f;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.account-card:hover {
+  background: #f8f7f3;
+}
+
+.account-card h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.account-logout {
+  margin-top: 30px;
+  padding: 12px 25px;
+  border: 1px solid #77715f;
+  background: transparent;
+  color: #39382f;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .account-grid {
+    grid-template-columns: 1fr;
+  }
+}

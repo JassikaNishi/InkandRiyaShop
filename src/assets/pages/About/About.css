@@ -1,0 +1,75 @@
+
+.info-page {
+  min-height: 70vh;
+  padding: 70px 10%;
+  color: #39382f;
+}
+
+.info-eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #898577;
+  margin-bottom: 15px;
+}
+
+.info-page > h1 {
+  font-size: 38px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.about-hero {
+  background: #f3f1e9;
+  padding: 55px;
+  margin-bottom: 45px;
+}
+
+.about-hero h2,
+.about-section h2 {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.about-hero p,
+.about-section p,
+.contact-intro {
+  font-size: 15px;
+  color: #777267;
+  line-height: 1.9;
+  max-width: 650px;
+}
+
+.about-section {
+  margin: 40px 0;
+}
+
+.contact-email {
+  display: inline-block;
+  margin: 25px 0;
+  color: #77715f;
+  font-size: 18px;
+}
+
+.contact-socials {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.contact-socials a {
+  color: #77715f;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .info-page {
+    padding: 45px 6%;
+  }
+
+  .about-hero {
+    padding: 30px;
+  }
+}

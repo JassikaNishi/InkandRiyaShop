@@ -1,0 +1,97 @@
+
+.shop-sidebar {
+  width: 280px;
+  min-width: 280px;
+  padding: 28px 26px;
+  background: #fffefa;
+  border: 1px solid #e9e6dc;
+  border-radius: 4px;
+  height: fit-content;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.sidebar-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.sidebar-heading h2 {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 500;
+  color: #33372f;
+}
+
+.sidebar-heading button {
+  border: none;
+  background: none;
+  text-decoration: underline;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: #596b55;
+  white-space: nowrap;
+}
+
+.sidebar-section {
+  padding: 24px 0;
+  border-top: 1px solid #e9e6dc;
+}
+
+.sidebar-section h3 {
+  margin: 0 0 16px;
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 500;
+  color: #33372f;
+}
+
+.sidebar-section select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 12px;
+  border: 1px solid #dedbd2;
+  border-radius: 0;
+  background: #fffefa;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: #33372f;
+  outline: none;
+  cursor: pointer;
+}
+
+.sidebar-section select:focus {
+  border-color: #596b55;
+}
+
+.sidebar-section input[type='range'] {
+  width: 100%;
+  accent-color: #596b55;
+  cursor: pointer;
+}
+
+.sidebar-section p {
+  margin: 10px 0 0;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: #85877d;
+}
+
+@media (max-width: 900px) {
+  .shop-sidebar {
+    width: 250px;
+    min-width: 250px;
+  }
+}
+
+@media (max-width: 600px) {
+  .shop-sidebar {
+    width: 100%;
+    min-width: 0;
+    padding: 22px;
+  }
+}

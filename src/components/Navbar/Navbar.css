@@ -1,0 +1,227 @@
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.announcement {
+  background: #596b55;
+  color: white;
+  text-align: center;
+  padding: 9px;
+  font-size: 11px;
+  letter-spacing: 1.8px;
+}
+
+.navbar {
+  min-height: 78px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #f7f5ef;
+  border-bottom: 1px solid #e9e6dc;
+}
+
+.brand-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  white-space: nowrap;
+}
+
+.brand-logo span {
+  color: #596b55;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links > a,
+.nav-dropdown > button {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: #42483e;
+  background: transparent;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 12px 0;
+}
+
+.nav-links a:hover,
+.nav-dropdown > button:hover {
+  color: #71866a;
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown > button span {
+  margin-left: 4px;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: -18px;
+  min-width: 190px;
+  padding: 12px 0;
+  background: #fffefa;
+  border: 1px solid #e9e6dc;
+  box-shadow: 0 12px 25px #33333312;
+  animation: dropdownFade 0.2s ease;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 12px 20px;
+  font-size: 13px;
+  color: #42483e;
+}
+
+.dropdown-menu a:hover {
+  background: #edf0e8;
+}
+
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+}
+
+.nav-icons a {
+  color: #42483e;
+  font-size: 17px;
+}
+
+.nav-icons a:hover {
+  color: #71866a;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 15px 5%;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .nav-icons {
+    gap: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-logo {
+    font-size: 24px;
+  }
+
+  .nav-links {
+    gap: 13px;
+  }
+
+  .nav-links > a,
+  .nav-dropdown > button {
+    font-size: 11px;
+  }
+}
+
+/* Make Sign Out match the dropdown links */
+.dropdown-menu button {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dropdown-menu button:hover {
+  background-color: #f7f5ef;
+}
+
+
+/* InkAndRiya account dropdown */
+.account-dropdown {
+  position: relative;
+}
+
+.account-dropdown .dropdown-menu {
+  position: absolute;
+  top: 90%;
+  right: 0%;
+  left: auto;
+  width: 225px;
+  min-width: 0;
+  max-width: calc(100vw - 24px);
+  
+  box-sizing: border-box;
+  background: #fffefa;
+  border: 1px solid #e9e6dc;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(51, 55, 47, 0.10);
+  animation: dropdownFade 0.2s ease;
+}
+
+.account-dropdown .dropdown-menu::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -11px;
+  height: 11px;
+}
+.account-dropdown .dropdown-menu a,
+.account-dropdown .dropdown-menu button {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #42483e;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  text-align: left;
+  text-decoration: none;
+  white-space: nowrap;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.account-dropdown .dropdown-menu a:hover,
+.account-dropdown .dropdown-menu button:hover {
+  background: #edf0e8;
+  color: #596b55;
+}
+
+
+

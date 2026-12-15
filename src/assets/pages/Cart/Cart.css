@@ -1,0 +1,145 @@
+
+.cart-page {
+  padding: 55px 7% 90px;
+  color: #39382f;
+  min-height: 65vh;
+}
+
+.cart-eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #898577;
+  margin-bottom: 12px;
+}
+
+.cart-page h1 {
+  font-size: 34px;
+  font-weight: 500;
+  margin-bottom: 35px;
+}
+
+.continue-shopping {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 24px;
+  background: #77715f;
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 0.8fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 120px 1fr auto;
+  gap: 22px;
+  padding: 22px 0;
+  border-bottom: 1px solid #e5e2da;
+}
+
+.cart-item-image {
+  aspect-ratio: 4 / 5;
+  background: #efeee8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: #898577;
+}
+
+.cart-item-details h3 {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.cart-item-details p {
+  font-size: 13px;
+  color: #777267;
+  margin-bottom: 7px;
+}
+
+.cart-quantity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.cart-quantity button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.remove-item {
+  border: none;
+  background: none;
+  text-decoration: underline;
+  font-size: 12px;
+  margin-top: 12px;
+  cursor: pointer;
+  color: #777267;
+}
+
+.cart-item-total {
+  font-size: 14px;
+}
+
+.cart-summary {
+  background: #f8f7f3;
+  padding: 25px;
+}
+
+.cart-summary h2 {
+  font-size: 19px;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.cart-summary > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.cart-grand-total {
+  border-top: 1px solid #dedbd2;
+  padding-top: 18px;
+  font-size: 15px !important;
+}
+
+.checkout-button {
+  display: block;
+  text-align: center;
+  background: #77715f;
+  color: white;
+  padding: 15px;
+  margin-top: 25px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+@media (max-width: 750px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .cart-item {
+    grid-template-columns: 85px 1fr;
+  }
+
+  .cart-item-total {
+    grid-column: 2;
+  }
+}

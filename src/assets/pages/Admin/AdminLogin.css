@@ -1,0 +1,75 @@
+
+.admin-login-page {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #f7f5ef;
+}
+
+.admin-login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  background: #fffefa;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.admin-eyebrow {
+  color: #596b55;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-login-card h1 {
+  color: #33372f;
+  font-family: 'Playfair Display', serif;
+  margin: 0;
+}
+
+.admin-login-card > p:not(.admin-eyebrow) {
+  color: #85877d;
+  margin-bottom: 12px;
+}
+
+.admin-login-card label {
+  color: #33372f;
+  font-size: 14px;
+}
+
+.admin-login-card input {
+  padding: 13px;
+  border: 1px solid #dce3d5;
+  border-radius: 6px;
+  outline: none;
+  background: #fffefa;
+}
+
+.admin-login-card input:focus {
+  border-color: #596b55;
+}
+
+.admin-login-card button {
+  padding: 14px;
+  background: #596b55;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.admin-login-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-login-error {
+  color: #b42318;
+  font-size: 13px;
+}
